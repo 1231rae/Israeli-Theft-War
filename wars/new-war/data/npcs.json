@@ -1,0 +1,15 @@
+[
+  {
+    "id": "npc-01",
+    "name": "Contact",
+    "role": "mission giver",
+    "bio": "One or two sentences the NPC model can use.",
+    "model": "assets/models/contact.glb",
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "dialogue": "npc-01"
+  }
+]
