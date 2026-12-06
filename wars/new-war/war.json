@@ -1,0 +1,42 @@
+{
+  "id": "new-war",
+  "title": "New War",
+  "version": "0.1.0",
+  "author": "",
+  "description": "Short pitch for this war.",
+  "story": {
+    "protagonist": "Tom, half-Israeli half-American, raised in Italy, chasing millions and a ticket to the US.",
+    "prologue": "Play Jerry, Tom's father, during the SSQ orange heist one year earlier. He dies when a stolen Ben Gurion plane kamikazes the crew.",
+    "antagonists": ["SSQ (red bandanas)", "KMS (blue bandanas)"],
+    "missionCount": 25
+  },
+  "tone": {
+    "rating": "mature",
+    "humor": "GTA-style comedy, heavy swearing, no slurs",
+    "language": "English to Tom, Hebrew between NPCs, English subtitles",
+    "subtitles": true
+  },
+  "entry": "scripts/war.js",
+  "start": {
+    "district": "Rehovot",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "time": 18,
+    "weather": "clear"
+  },
+  "missions": "data/missions.json",
+  "npcs": "data/npcs.json",
+  "dialogue": "data/dialogue.json",
+  "assets": {
+    "models": "assets/models",
+    "textures": "assets/textures",
+    "audio": "assets/audio"
+  },
+  "requirements": {
+    "visualStyle": "gta6",
+    "ragdoll": true,
+    "jigglePhysics": true,
+    "responsive": ["mobile", "console", "desktop"]
+  }
+}
